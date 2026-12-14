@@ -1,0 +1,10 @@
+{
+  "note": "Written by `dart run mediapipe_core:bundle_models`. List models in pubspec.yaml instead of editing this file.",
+  "models": [
+    {
+      "model": "mediapipe_vision: face_detector",
+      "file": "b4578f35940bf5a1a655214a1cce5cab13eba73c1297cd78e1a04c2380b0152f",
+      "url": "https://huggingface.co/litert-community/MediaPipe-FaceDetector-BlazeFace-Short-Range/resolve/1ab2d0325e858c9aa0bbf89e85a759ec7e394f25/blaze_face_short_range.tflite"
+    }
+  ]
+}
